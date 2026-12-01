@@ -6,7 +6,7 @@ Listing, saved 2026-12-01:
 
 <https://www.fivebelow.com/products/retro-handheld-gaming-console-9258503?variant=9258504>
 
-Style on that page: White. Variant image prefix: `9258504`. The eight files in `images/fivebelow-*.jpg` are the gallery images from that page.
+Style on that page: White. Variant image prefix: `9258504`. The photos below are the gallery images from that page, saved as 3000×3000 JPEGs.
 
 The page text is only:
 
@@ -16,30 +16,54 @@ The page text is only:
 
 ## Retail photos
 
-| File | What it shows |
-|---|---|
-| `images/fivebelow-01.jpg` | Front. Wide white shell, dark screen, cross pad, Select and Start, four colored face buttons. |
-| `images/fivebelow-02.jpg` | Front three-quarter. USB-C is on the left edge. |
-| `images/fivebelow-03.jpg` | Back. Vivitar label, shoulder buttons, a port, speaker slots. |
-| `images/fivebelow-04.jpg` | Unit next to a USB cable and a composite AV cable. |
-| `images/fivebelow-05.jpg` | Box front. |
-| `images/fivebelow-06.jpg` | Box front and side. |
-| `images/fivebelow-07.jpg` | Box back and side. |
-| `images/fivebelow-08.jpg` | Box back. |
+![Front](images/fivebelow-01.jpg)
 
-The label in `fivebelow-03.jpg` reads:
+Front. Portrait white shell, dark screen, cross pad, speaker grille, Reset, Select, Start, and colored X, Y, A, and B buttons.
+
+![Front three-quarter](images/fivebelow-02.jpg)
+
+Front three-quarter. USB-C is on the left edge, with a slide switch above it.
+
+![Back](images/fivebelow-03.jpg)
+
+Back. Four shoulder buttons, marked L1, L2, R1, and R2, a battery door, and the rating label.
+
+The label reads:
 
 - VIVITAR
 - Item# FBARC108-GRY
-- Input: DC 5V
-- Li-ion battery, 3.7V / 350mAh
+- Input: DC 5V ⎓ 0.2A
+- Battery Type: Li-ion Battery-3.7V/350mAh
+- MID# 0430726
 - Made in China
 
-The opened unit below was not measured to confirm the battery rating. That line is what the listing photo prints.
+The opened unit was not measured to confirm the battery rating. That line is what the label prints.
+
+![Cables](images/fivebelow-04.jpg)
+
+USB-A to USB-C cable, and an AV cable with yellow and red RCA plugs plus a 3.5 mm plug.
+
+![Box front](images/fivebelow-05.jpg)
+
+Box front. It says 100+ built-in games, retro design, and 6-bit color display.
+
+![Box front and side](images/fivebelow-06.jpg)
+
+Box front and side.
+
+![Box back and side](images/fivebelow-07.jpg)
+
+Box back. The features printed there include a 2.8 inch 6-bit color display and 240 by 320 screen resolution. That is the box claim, not a measurement of this panel.
+
+![Box back](images/fivebelow-08.jpg)
+
+Box back, straight on.
 
 ## Opened board
 
-`images/board.jpg` is the inside of this unit, component side, photographed 2026-12-01.
+Inside of this unit, component side, photographed 2026-12-01.
+
+![Opened board](images/board.jpg)
 
 Markings that are readable on the board:
 
@@ -76,7 +100,7 @@ The other removable drives on that PC were an older card reader with no media in
 These were checked and are still unknown. They are not in this note as guesses.
 
 - Part number on `U1`
-- LCD controller and resolution
+- LCD controller. The box prints 2.8 inch, 240×320, 6-bit. The chip on the glass is still unread.
 - Part number on `U9`
 - Whether the USB-C data pins are wired or only VBUS is
 - Which switch is which button
