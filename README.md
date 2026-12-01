@@ -1,6 +1,6 @@
 # Miscellaneous Consoles
 
-Board photos and notes on cheap handhelds and plug-and-play consoles. One folder per unit. The notes stick to markings that can be read and behavior that was observed.
+Board photos and notes on cheap handhelds and plug-and-play consoles. 
 
 ## Units
 
